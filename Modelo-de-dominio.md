@@ -1,1 +1,1 @@
-[img]https://i.imgur.com/Pkoogk3.png[/img]
+[![alt](url)](https://imgur.com/Pkoogk3)
