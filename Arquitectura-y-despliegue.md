@@ -10,3 +10,5 @@ Sin microservicios: No hay varios programas o servidores independientes corriend
 
 Ventaja principal: Es más fácil de programar, probar en las compus del grupo y desplegar durante la cursada.  
 Riesgo principal: Como todo está en el mismo proyecto, si no somos ordenados nos podemos pisar mezclando cosas de la base de datos dentro de la pantalla o viceversa (acoplamiento).
+<img width="736" height="452" alt="Deployment_Diagram0" src="https://github.com/user-attachments/assets/2f899260-d355-4fce-8465-4a8970393bfa" />
+<img width="718" height="828" alt="ClassDiagram_000" src="https://github.com/user-attachments/assets/78935123-7494-4300-8c85-ea8fb5d8d9cf" />
